@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-feature-settings: "cv11", "ss01";
+    font-variation-settings: "opsz" 14;
+  }
+}
+
+@layer components {
+  .enterprise-card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200;
+  }
+  
+  .gradient-orange {
+    @apply bg-gradient-to-br from-orange-500 to-orange-600;
+  }
+  
+  .gradient-green {
+    @apply bg-gradient-to-br from-green-500 to-green-600;
+  }
+}
